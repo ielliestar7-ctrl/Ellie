@@ -1,0 +1,16 @@
+{
+  "name": "school-health-guide-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "موقع الموجه الصحي المدرسي: صفحة ثابتة + واجهات api على Vercel",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build:site": "python3 source/build/build.py",
+    "dev": "node dev-server.mjs",
+    "test": "node --test test/api.test.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.8.0"
+  }
+}
